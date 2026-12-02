@@ -55,18 +55,19 @@ body {
 .main-container {
   margin: 0 auto;
   max-width: 1000px;
-  margin-top: 6rem;
 }
 /* name */
 .name-section {
   display: flex;
   align-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
   gap: 2rem;
 }
 .profile {
   position: relative;
   overflow: hidden;
-  width: 1000px;
+  width: 1500px;
   aspect-ratio: 4/3;
 }
 .video {
@@ -124,8 +125,7 @@ body {
 
 /* ========== SERVICES ========== */
 .services-section {
-  margin-top: 5rem;
-  margin-bottom: 3rem;
+  margin-bottom: 10rem;
 }
 .services-section > p {
   font-size: 1.7rem;
@@ -222,7 +222,7 @@ body {
 /* ========== PROJECTS ========== */
 
 .projects-section {
-  margin-bottom: 3rem;
+  margin-bottom: 10rem;
 }
 
 .projects-section > p {
@@ -679,7 +679,7 @@ table {
 
 /* ========== ABOUT ME ========== */
 .outside-section {
-  margin-bottom: 3rem;
+  margin-bottom: 10rem;
 }
 .outside-section > p {
   font-size: 1.7rem;
@@ -773,7 +773,7 @@ table {
 
 /* ========== CERTIFICATES ========== */
 .certificates-section {
-  margin-bottom: 3rem;
+  margin-bottom: 10rem;
 }
 
 .certificates-section > p {
@@ -826,7 +826,7 @@ table {
 
 /* ========== CONTACT ME ========== */
 .contact-section {
-  margin-bottom: 2rem;
+  margin-bottom: 5rem;
 }
 .contact-section > p {
   font-size: 1.7rem;
