@@ -1047,6 +1047,9 @@ span {
 }
 
 /* Projects */
+.sample-projects {
+  margin-bottom: 5rem;
+}
 .case-study {
   display: flex;
   border: 1px solid var(--color-border);
@@ -1106,20 +1109,18 @@ span {
 .img-container img {
   width: 100%;
   height: 100%;
-  object-fit: cover; /* Fills the box cleanly without distortion */
-  object-position: top; /* Keeps the top of your email screenshot visible */
-  display: block; /* Removes tiny default whitespace under images */
+  object-fit: cover;
+  object-position: top;
+  display: block;
 }
 
 /* Tools */
-.tools-contact {
-  display: flex;
-  gap: 2rem;
-  margin-top: 5rem;
+.tools {
   margin-bottom: 5rem;
 }
 .icons {
   display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
   margin-top: 1rem;
 }
@@ -1341,6 +1342,24 @@ span {
   }
   .footer > p {
     font-size: var(--font-size-body);
+  }
+
+  /* ========== PRODUCTIVITY PAGE STYLE ========== */
+  .case-study {
+    flex-direction: column;
+  }
+  .left,
+  .right {
+    width: 100%;
+  }
+  .left img {
+    display: none;
+  }
+  .left {
+    margin-bottom: 0;
+  }
+  .right {
+    margin-bottom: 2rem;
   }
 }
 
