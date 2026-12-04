@@ -126,35 +126,35 @@ const projects = [
       },
     ],
   },
-  {
-    image: "assets/images/projects/productivity/digital-marketing-ppt.webp",
-    title: "Presentation",
-    category: "productivity",
-    description: "Simple presentation",
-    link: { view: "https://canva.link/xjbx5gkqwowtofa" },
-    techStack: [
-      {
-        name: "Canva",
-        icon: "assets/icons/canva.svg",
-        local: true,
-      },
-    ],
-  },
+  // {
+  //   image: "assets/images/projects/productivity/digital-marketing-ppt.webp",
+  //   title: "Presentation",
+  //   category: "productivity",
+  //   description: "Simple presentation",
+  //   link: { view: "https://canva.link/xjbx5gkqwowtofa" },
+  //   techStack: [
+  //     {
+  //       name: "Canva",
+  //       icon: "assets/icons/canva.svg",
+  //       local: true,
+  //     },
+  //   ],
+  // },
 
-  {
-    image: "assets/images/projects/productivity/pestle-analysis-ppt.webp",
-    title: "Presentation",
-    category: "productivity",
-    description: "Simple presentation",
-    link: { view: "https://canva.link/g6imnf56azm05b9" },
-    techStack: [
-      {
-        name: "Canva",
-        icon: "assets/icons/canva.svg",
-        local: true,
-      },
-    ],
-  },
+  // {
+  //   image: "assets/images/projects/productivity/pestle-analysis-ppt.webp",
+  //   title: "Presentation",
+  //   category: "productivity",
+  //   description: "Simple presentation",
+  //   link: { view: "https://canva.link/g6imnf56azm05b9" },
+  //   techStack: [
+  //     {
+  //       name: "Canva",
+  //       icon: "assets/icons/canva.svg",
+  //       local: true,
+  //     },
+  //   ],
+  // },
 
   // Media
   {
