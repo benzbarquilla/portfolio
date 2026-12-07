@@ -8,7 +8,7 @@ A minimalist personal portfolio showcasing my projects, skills, and ways to get 
 
 ## Built With
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js)](https://skillicons.dev)
 
 <!--
 
