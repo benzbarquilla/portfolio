@@ -8,7 +8,7 @@ A minimalist personal portfolio showcasing my projects, skills, and ways to get 
 
 ## Built With
 
-![HTML and CSS](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css)](https://skillicons.dev)
 
 <!--
 
@@ -28,5 +28,4 @@ A minimalist personal portfolio showcasing my projects, skills, and ways to get 
 
 ## Contact
 
-[benzdbarquilla@gmail.com](benzdbarquilla@gmail.com) · [LinkedIn](https://www.linkedin.com/in/benz-barquilla-403258454)
-Use code with caution.
+[Email](benzdbarquilla@gmail.com) · [LinkedIn](https://www.linkedin.com/in/benz-barquilla-403258454)
