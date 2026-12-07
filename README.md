@@ -8,8 +8,7 @@ A minimalist personal portfolio showcasing my projects, skills, and ways to get 
 
 ## Built With
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
+![HTML and CSS](https://skillicons.dev)
 
 <!--
 
@@ -29,6 +28,5 @@ A minimalist personal portfolio showcasing my projects, skills, and ways to get 
 
 ## Contact
 
-[![Email](https://shields.io)](mailto:benzdbarquilla@gmail.com)
-[![GitHub](https://shields.io)](https://github.com/benzbarquilla)
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/benz-barquilla-403258454/)
+[benzdbarquilla@gmail.com](benzdbarquilla@gmail.com) · [LinkedIn](https://www.linkedin.com/in/benz-barquilla-403258454)
+Use code with caution.
