@@ -20,6 +20,21 @@ const projects = [
     ],
   },
   {
+    image: "assets/images/projects/idp/desktop.webp",
+    mobile: "assets/images/projects/idp/mobile.webp",
+    title: "ISAAC Internal Developer Platform",
+    category: "development",
+    link: {
+      demo: "https://drive.google.com/drive/folders/1veUNi_15-Dk4YzHJiBd1vdJbfRHMwtzt?usp=sharing",
+    },
+    description:
+      "Developed responsive frontend pages and UI components for an Internal Developer Platform during my internship, collaborating with another intern.",
+    techStack: [
+      { name: "Next.js", icon: "nextjs/nextjs-original" },
+      { name: "CSS", icon: "css3/css3-original" },
+    ],
+  },
+  {
     image: "assets/images/projects/apex/desktop-1.webp",
     mobile: "assets/images/projects/apex/mobile-1.png",
     title: "Apex Home Cleaning - Personal Project",
@@ -36,22 +51,6 @@ const projects = [
         icon: "assets/icons/elementor.svg",
         local: "true",
       },
-    ],
-  },
-  {
-    image: "assets/images/projects/idp/desktop.webp",
-    mobile: "assets/images/projects/idp/mobile.webp",
-    title: "ISAAC Internal Developer Platform",
-    category: "development",
-    link: {
-      demo: "https://drive.google.com/drive/folders/1veUNi_15-Dk4YzHJiBd1vdJbfRHMwtzt?usp=sharing",
-    },
-    description:
-      "Developed the frontend UI of an Internal Developer Platform, focusing on responsive layouts, usability, and consistent experiences across desktop and mobile screens.",
-    techStack: [
-      { name: "Next.js", icon: "nextjs/nextjs-original" },
-      { name: "React", icon: "react/react-original" },
-      { name: "CSS", icon: "css3/css3-original" },
     ],
   },
   {

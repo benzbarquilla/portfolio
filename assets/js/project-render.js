@@ -12,9 +12,9 @@ const icons = {
 };
 function getProjectLinks(link = {}) {
   const linkConfig = [
-    { key: "view", label: "Live", icon: icons.external },
-    { key: "code", label: "Code", icon: icons.code },
-    { key: "demo", label: "Demo", icon: icons.play },
+    { key: "view", label: "Live Demo", icon: icons.external },
+    { key: "code", label: "Source Code", icon: icons.code },
+    { key: "demo", label: "Screenshots", icon: icons.play },
   ];
 
   return linkConfig

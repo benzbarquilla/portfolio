@@ -145,7 +145,6 @@ function createStack(container, images, options = {}) {
 
 // usage
 const images = [
-  "assets/images/profile/9.webp",
   "assets/images/profile/1.webp",
   "assets/images/profile/2.webp",
   "assets/images/profile/3.webp",
@@ -154,6 +153,7 @@ const images = [
   "assets/images/profile/6.webp",
   "assets/images/profile/7.webp",
   "assets/images/profile/8.webp",
+  "assets/images/profile/10.jpg",
 ];
 
 createStack(document.getElementById("stack"), images, {
