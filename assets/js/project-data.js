@@ -174,24 +174,24 @@ const projects = [
       },
     ],
   },
-  {
-    image: "assets/images/projects/digital/2.webp",
-    title: "Short-Form Edit",
-    category: "digital",
-    type: "video",
-    // tall: true,
-    link: {
-      view: "https://drive.google.com/file/d/1MzzSAZ1xv0ATZdYUmuj7DEP_bF5B52Nf/view?usp=sharing",
-    },
-    description: "I turned a long video into a fully edited short.",
-    techStack: [
-      {
-        name: "Capcut",
-        icon: "assets/icons/capcut.svg",
-        local: true,
-      },
-    ],
-  },
+  // {
+  //   image: "assets/images/projects/digital/2.webp",
+  //   title: "Short-Form Edit",
+  //   category: "digital",
+  //   type: "video",
+  //   // tall: true,
+  //   link: {
+  //     view: "https://drive.google.com/file/d/1MzzSAZ1xv0ATZdYUmuj7DEP_bF5B52Nf/view?usp=sharing",
+  //   },
+  //   description: "I turned a long video into a fully edited short.",
+  //   techStack: [
+  //     {
+  //       name: "Capcut",
+  //       icon: "assets/icons/capcut.svg",
+  //       local: true,
+  //     },
+  //   ],
+  // },
 
   {
     image: "assets/images/projects/digital/1.webp",
