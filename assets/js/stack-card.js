@@ -153,7 +153,7 @@ const images = [
   "assets/images/profile/6.webp",
   "assets/images/profile/7.webp",
   "assets/images/profile/8.webp",
-  "assets/images/profile/10.jpg",
+  "assets/images/profile/9.JPG",
 ];
 
 createStack(document.getElementById("stack"), images, {
