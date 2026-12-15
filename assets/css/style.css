@@ -57,6 +57,7 @@ body {
   margin: 0 auto;
   max-width: 1140px;
 }
+
 /* name */
 .name-section {
   display: flex;
@@ -88,32 +89,17 @@ body {
   gap: 0.5rem;
 }
 
-.name > p {
-  font-weight: 500;
-  font-size: 4rem;
-  white-space: nowrap;
-  overflow: hidden;
-  display: inline-block;
-  border-right: 3px solid var(--color-text);
-  width: 13ch;
-  animation:
-    typing 2s steps(13, end) forwards,
-    blink 0.75s step-end infinite;
-}
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 9ch;
-  }
+.hero-name {
+  font-weight: 300;
+  font-size: clamp(1.1rem, 0.7rem + 1.5vw, 2rem);
 }
 
-@keyframes blink {
-  50% {
-    border-color: transparent;
-  }
+.hero-role {
+  font-weight: 600;
+  font-size: clamp(2.25rem, 1.5rem + 3.5vw, 4rem);
+  line-height: 1.1;
 }
+
 /* ========== ABOUT ========== */
 .about-section {
   display: flex;
@@ -128,12 +114,15 @@ body {
 
 /* ========== SERVICES ========== */
 .services-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
   margin-bottom: 10rem;
 }
 .services-section > p {
   font-size: 1.7rem;
   font-weight: 300;
-  margin-bottom: 2rem;
+  margin-bottom: 1rem;
 }
 .services-grid {
   display: flex;
@@ -228,10 +217,26 @@ body {
   margin-bottom: 10rem;
 }
 
-.projects-section > p {
+.projects-link > p {
   font-size: 1.7rem;
   font-weight: 300;
+}
+.projects-link {
+  display: flex;
+  justify-content: space-between;
   margin-bottom: 1rem;
+}
+
+.projects-link a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--font-size-body);
+  color: var(--color-text-muted);
+}
+.projects-link a:hover {
+  text-decoration: underline;
+  color: var(--color-text);
 }
 
 .projects-grid {
@@ -556,13 +561,11 @@ body {
 
 /* ========== EXPERIENCE ========== */
 .experience-section {
-  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
 }
-.experience-section > p {
-  font-size: 1.7rem;
-  font-weight: 300;
-  margin-bottom: 1rem;
-}
+
 table {
   border-collapse: collapse;
   width: 100%;
@@ -616,14 +619,12 @@ table {
 
 /* ========== TECHNOLOGIES ========== */
 .skills-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
   overflow: hidden;
   width: 100%;
   margin-bottom: 3rem;
-}
-.skills-section > p {
-  font-size: 1.7rem;
-  font-weight: 300;
-  margin-bottom: 2rem;
 }
 
 .marquee__track {
@@ -658,12 +659,10 @@ table {
 
 /* ========== EDUCATION ========== */
 .education-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
   margin-bottom: 10rem;
-}
-.education-section > p {
-  font-size: 1.7rem;
-  font-weight: 300;
-  margin-bottom: 2rem;
 }
 .campus {
   display: flex;
@@ -776,13 +775,10 @@ table {
 
 /* ========== CERTIFICATES ========== */
 .certificates-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
   margin-bottom: 3rem;
-}
-
-.certificates-section > p {
-  font-size: 1.7rem;
-  font-weight: 300;
-  margin-bottom: 2rem;
 }
 
 .cert-grid {
@@ -830,13 +826,16 @@ table {
 
 /* ========== CONTACT ME ========== */
 .contact-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
   margin-bottom: 5rem;
 }
-.contact-section > p {
+/* .contact-section > p {
   font-size: 1.7rem;
   font-weight: 300;
   margin-bottom: 1rem;
-}
+} */
 .container {
   display: flex;
   gap: 2rem;
@@ -985,13 +984,15 @@ span {
   gap: 1rem;
   margin-bottom: 5rem;
 }
-.header-2 {
+.eyebrow {
   font-size: 0.8rem;
   text-transform: uppercase;
-  font-weight: bold;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  color: var(--color-text-muted);
 }
-.header-1 {
-  font-size: 1.7rem;
+.section-title {
+  font-size: clamp(1rem, 1.2rem + 1.5vw, 1.7rem);
   font-weight: 300;
 }
 .cards {
@@ -1165,33 +1166,11 @@ span {
     gap: 1rem;
   }
   .profile {
-    width: 250px;
-  }
-  .name {
-    gap: 1rem;
-  }
-  .name > p {
-    display: block;
-    margin: 0 auto;
-    font-size: 30px;
-  }
-
-  /* ========== ABOUT ========== */
-  .about-section > p {
-    text-align: justify;
-    hyphens: auto;
-    font-size: var(--font-size-body);
-  }
-
-  /* ========== SERVICES ========== */
-  .services-section > p {
-    font-size: 20px;
+    width: 400px;
   }
 
   /* ========== PROJECTS ========== */
-  .projects-section > p {
-    font-size: 20px;
-  }
+
   .header > p {
     font-size: 20px;
   }
@@ -1216,10 +1195,6 @@ span {
   }
 
   /* ========== EXPERIENCE ========== */
-  .experience-section > p {
-    font-size: 20px;
-  }
-
   .experience-section table,
   .experience-section tbody {
     display: block;
@@ -1263,11 +1238,6 @@ span {
     font-size: 0.8rem;
   }
 
-  /* ========== TECHNOLOGIES ========== */
-  .skills-section > p {
-    font-size: 20px;
-  }
-
   /* ========== EDUCATION ========== */
   .education-section > p {
     font-size: 20px;
@@ -1277,9 +1247,6 @@ span {
   }
 
   /* ========== ABOUT ME ========== */
-  .outside-section > p {
-    font-size: 20px;
-  }
   .outside-container {
     flex-direction: column;
     gap: 2rem;
@@ -1297,9 +1264,6 @@ span {
   }
 
   /* ========== CERTIFICATIONS ========== */
-  .certificates-section > p {
-    font-size: 20px;
-  }
   .cert-badge {
     width: 150px;
   }
@@ -1309,10 +1273,6 @@ span {
   }
 
   /* ========== CONTACTS ========== */
-  .contact-section > p {
-    font-size: 20px;
-    margin-bottom: 0.5rem;
-  }
   .container {
     flex-direction: column;
     gap: 1rem;
@@ -1342,7 +1302,6 @@ span {
     font-size: var(--font-size-body);
   }
   .resume-button {
-    align-self: center;
     width: 120px;
     font-size: var(--font-size-body);
   }
