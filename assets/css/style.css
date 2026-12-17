@@ -29,8 +29,9 @@ body {
     margin-left: auto;
   }
   .nav-links > li > a {
-    font-size: var(--font-size-main);
+    font-size: var(--font-size-body);
     color: var(--color-text-muted);
+    text-transform: uppercase;
   }
   .nav-links > li > a:hover {
     color: var(--color-text);
@@ -61,7 +62,6 @@ body {
 .name-section {
   display: flex;
   align-items: center;
-  min-height: 100vh;
   min-height: 100dvh;
   gap: 1rem;
 }
@@ -754,34 +754,44 @@ table {
   user-select: none;
   -webkit-user-drag: none;
 }
-
 /* ========== CERTIFICATES ========== */
+
 .certificates-section {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: 2rem;
   margin-bottom: 10rem;
 }
 
+/* stage */
 .cert-grid {
-  display: flex;
-  flex-wrap: wrap;
+  position: relative;
+  height: 300px;
+  perspective: 1000px;
+  overflow-x: clip; /* hidden cards can't cause sideways scroll on phones */
 }
 
 .cert-badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: clamp(120px, 26vw, 220px);
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 0.5rem;
-  width: 100%;
-  max-width: 220px;
-  padding-top: 1rem;
+  padding-top: 2rem;
   text-decoration: none;
   color: var(--color-text);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform 0.5s ease,
+    opacity 0.5s ease;
 }
 
 .cert-badge img {
-  height: 50px;
+  height: 250px;
   object-fit: contain;
   transition: transform 0.2s ease;
 }
@@ -790,31 +800,92 @@ table {
   transform: translateY(-4px) scale(1.05);
 }
 
+/* position: center */
+.cert-badge[data-pos="0"] {
+  z-index: 3;
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) scale(1);
+}
+
+/* left */
+.cert-badge[data-pos="-1"] {
+  z-index: 2;
+  opacity: 0.75;
+  pointer-events: auto;
+  transform: translateX(calc(-50% - 85%)) rotateY(25deg) rotateZ(-5deg)
+    scale(0.85);
+}
+/* right */
+.cert-badge[data-pos="1"] {
+  z-index: 2;
+  opacity: 0.75;
+  pointer-events: auto;
+  transform: translateX(calc(-50% + 85%)) rotateY(-25deg) rotateZ(5deg)
+    scale(0.85);
+}
+
+/* off-stage parking spots so cards slide in and out smoothly */
+.cert-badge[data-pos="far-left"] {
+  transform: translateX(calc(-50% - 120%)) rotateY(35deg) scale(0.7);
+}
+
+.cert-badge[data-pos="far-right"] {
+  transform: translateX(calc(-50% + 120%)) rotateY(-35deg) scale(0.7);
+}
+
+/* name */
 .cert-name {
   font-size: var(--font-size-body);
   line-height: 1rem;
   text-align: center;
   color: var(--color-text-muted);
-  transition: color 0.2s ease;
   overflow: hidden;
+  transition:
+    color 0.2s ease,
+    opacity 0.3s ease;
 }
 
 .cert-badge:hover .cert-name {
   color: var(--color-text);
 }
 
-/* ========== CONTACT ME ========== */
+/* only the center card shows its name */
+.cert-badge:not([data-pos="0"]) .cert-name {
+  opacity: 0;
+}
+
+/* controls */
+.cert-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.cert-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: var(--button-text);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  transition: transform 0.2s ease;
+}
+
+.cert-btn:hover {
+  transform: scale(1.08);
+}
+
+/* ========== CONTACT ========== */
 .contact-section {
   display: flex;
   flex-direction: column;
   gap: 1rem;
   margin-bottom: 5rem;
 }
-/* .contact-section > p {
-  font-size: 1.7rem;
-  font-weight: 300;
-  margin-bottom: 1rem;
-} */
 .container {
   display: flex;
   gap: 2rem;
@@ -945,10 +1016,10 @@ span {
   margin-bottom: 5rem;
 }
 .eyebrow {
-  font-size: 0.8rem;
+  font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  font-weight: 600;
+  font-weight: 300;
   color: var(--color-text-muted);
 }
 .section-title {
@@ -1122,8 +1193,10 @@ span {
 
   /* ========== NAME ========== */
   .name-section {
-    flex-direction: column;
+    min-height: auto;
+    flex-direction: column-reverse;
     gap: 1rem;
+    margin-bottom: 5rem;
   }
   .profile {
     width: 380px;
@@ -1198,14 +1271,6 @@ span {
     font-size: 0.8rem;
   }
 
-  /* ========== EDUCATION ========== */
-  /* .education-section > p {
-    font-size: 20px;
-  }
-  .campus {
-    padding: 0px 10px;
-  } */
-
   /* ========== ABOUT ME ========== */
   .outside-container {
     flex-direction: column;
@@ -1224,12 +1289,34 @@ span {
   }
 
   /* ========== CERTIFICATIONS ========== */
-  .cert-badge {
-    width: 150px;
-  }
   .cert-grid {
-    gap: 0.5rem;
-    justify-content: center;
+    height: 150px;
+    touch-action: pan-y;
+
+    .cert-badge {
+      width: clamp(110px, 34vw, 140px);
+      padding-top: 1rem;
+    }
+
+    .cert-badge img {
+      height: 110px;
+      max-width: 100%;
+    }
+
+    /* pull the side cards in closer so they fit a narrow screen */
+    .cert-badge[data-pos="-1"] {
+      transform: translateX(calc(-50% - 70%)) rotateY(28deg) rotateZ(-5deg)
+        scale(0.8);
+    }
+    .cert-badge[data-pos="1"] {
+      transform: translateX(calc(-50% + 70%)) rotateY(-28deg) rotateZ(5deg)
+        scale(0.8);
+    }
+
+    /* the center name can be wider than the card so long titles wrap less */
+    .cert-badge[data-pos="0"] .cert-name {
+      width: 200px;
+    }
   }
 
   /* ========== CONTACTS ========== */
@@ -1286,19 +1373,19 @@ span {
   .right {
     margin-bottom: 2rem;
   }
-}
 
-/* touch screens: no hover, so keep it clean and mark videos with a small badge */
-@media (hover: none) {
-  .gallery-caption {
-    display: none;
-  }
+  /* touch screens: no hover, so keep it clean and mark videos with a small badge */
+  @media (hover: none) {
+    .gallery-caption {
+      display: none;
+    }
 
-  .gallery-play {
-    padding: 0.4rem;
-    font-size: 0.9rem;
-    opacity: 1;
-    transform: none;
-    transform: translate(-50%, -50%);
+    .gallery-play {
+      padding: 0.4rem;
+      font-size: 0.9rem;
+      opacity: 1;
+      transform: none;
+      transform: translate(-50%, -50%);
+    }
   }
 }
