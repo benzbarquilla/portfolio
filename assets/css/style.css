@@ -117,7 +117,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 2rem;
-  margin-bottom: 10rem;
+  margin-bottom: 3rem;
 }
 .services-section > p {
   font-size: 1.7rem;
@@ -605,7 +605,7 @@ table {
   gap: 1rem;
   overflow: hidden;
   width: 100%;
-  margin-bottom: 3rem;
+  margin-bottom: 10rem;
 }
 
 .marquee__track {
@@ -834,25 +834,6 @@ table {
   gap: 1rem;
 }
 
-.social-card {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-.social-card:hover {
-  text-decoration: underline;
-}
-
-.link {
-  display: flex;
-  gap: 0.5rem;
-}
-.link > p {
-  text-transform: uppercase;
-  font-weight: 700;
-  font-size: var(--font-size-body);
-  color: var(--color-text);
-}
 .resume-button {
   display: flex;
   gap: 0.5rem;
@@ -1273,12 +1254,7 @@ span {
     flex-direction: column;
     gap: 1rem;
   }
-  .social-card {
-    padding: 0 5px;
-  }
-  .link {
-    font-size: var(--font-size-body);
-  }
+
   .resume-button {
     width: 120px;
     font-size: var(--font-size-body);
