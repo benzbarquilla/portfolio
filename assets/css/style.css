@@ -15,7 +15,7 @@ body {
     display: flex;
     align-items: center;
     margin: 0 auto;
-    max-width: 1140px;
+    max-width: 1500px;
     padding: 16px 20px;
     gap: 2rem;
   }
@@ -55,13 +55,15 @@ body {
 }
 /* main */
 .main-container {
-  padding: 0px 100px 0px 100px;
+  max-width: 1500px;
+  margin: 0 auto;
 }
 
 /* name */
 .name-section {
   display: flex;
   align-items: center;
+  justify-content: center;
   min-height: 100dvh;
   gap: 1rem;
 }
@@ -237,7 +239,7 @@ body {
   display: flex;
   flex-direction: column;
   width: 100%;
-  max-width: 650px;
+  max-width: 740px;
   margin-bottom: 2rem;
   border-radius: 8px;
   overflow: hidden;
