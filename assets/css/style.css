@@ -921,26 +921,26 @@ table {
   gap: 1rem;
 }
 
-.resume-button {
+.button {
   display: flex;
   gap: 0.5rem;
   margin-top: 1rem;
-  padding: 10px 20px;
+  padding: 10px 30px;
   border: none;
   font-size: var(--font-main);
   width: fit-content;
   white-space: nowrap;
-  font-size: var(--font-size-main);
+  font-size: var(--font-size-body);
   background-color: var(--color-text);
   color: var(--button-text);
   transition: transform 0.3s ease-in-out;
 }
-.resume-button > a {
+.button > a {
   display: flex;
   align-items: center;
   gap: 0.5rem;
 }
-.resume-button:hover {
+.button:hover {
   transform: scale(1.05);
 }
 
