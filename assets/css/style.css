@@ -15,7 +15,7 @@ body {
     display: flex;
     align-items: center;
     margin: 0 auto;
-    max-width: 1500px;
+    max-width: 1400px;
     padding: 16px 20px;
     gap: 2rem;
   }
@@ -55,7 +55,7 @@ body {
 }
 /* main */
 .main-container {
-  max-width: 1400px;
+  max-width: 1200px;
   margin: 0 auto;
 }
 
@@ -88,6 +88,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
+  padding-left: 24px;
 }
 
 .hero-name {
@@ -252,7 +253,7 @@ body {
   display: flex;
   flex-direction: column;
   width: 100%;
-  max-width: 690px;
+  max-width: 590px;
   margin-bottom: 2rem;
   border-radius: 8px;
   overflow: hidden;
@@ -719,8 +720,8 @@ table {
 }
 
 .stack-wrap {
-  width: 230px;
-  height: 230px;
+  width: 250px;
+  height: 250px;
 }
 
 .stack-container {
@@ -1010,6 +1011,9 @@ span {
     flex-direction: column-reverse;
     gap: 1rem;
     margin-bottom: 5rem;
+  }
+  .name {
+    padding-left: 0;
   }
   .profile {
     width: 380px;
