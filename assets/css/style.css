@@ -100,6 +100,7 @@ body {
   font-weight: 600;
   font-size: clamp(2.25rem, 1.5rem + 3.5vw, 4rem);
   line-height: 1.1;
+  margin-bottom: 1rem;
 }
 
 /* Header */
@@ -925,7 +926,6 @@ table {
 .button {
   display: flex;
   gap: 0.5rem;
-  margin-top: 1rem;
   padding: 10px 30px;
   border: none;
   font-size: var(--font-main);
@@ -1152,7 +1152,7 @@ span {
     gap: 1rem;
   }
 
-  .resume-button {
+  .button {
     width: 120px;
     font-size: var(--font-size-body);
   }

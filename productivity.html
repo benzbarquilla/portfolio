@@ -20,18 +20,35 @@
     <link rel="stylesheet" href="assets/css/productivity.css" />
   </head>
   <body>
+    <header class="navbar2" id="navbar">
+      <nav class="nav-container2">
+        <ul class="nav-links2" id="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button
+          class="btn-mode"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+        ></button>
+      </nav>
+    </header>
     <main>
       <div class="main">
         <div class="hero-section">
           <div class="about">
-            <p>Hello, I'm <br />Benz Barquilla</p>
-            <p>
+            <p class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              Open to remote work
+            </p>
+            <p class="about-title">Hello, I'm <br />Benz Barquilla</p>
+            <p class="about-text">
               I help keep information, documents, and everyday tasks organized
               through practical digital tools.
             </p>
-            <button class="button">
-              <a href="#contact"> Hire me </a>
-            </button>
+            <a href="#contact" class="button"> Hire me </a>
           </div>
 
           <div class="hero-media">
@@ -52,7 +69,7 @@
         </div>
 
         <!-- What I Can Do Section -->
-        <div class="services">
+        <div class="services" id="services">
           <div>
             <p class="eyebrow">What I Can Do</p>
             <p class="section-title">How I Can Help</p>
@@ -262,7 +279,7 @@
           </div>
         </div>
 
-        <div class="sample-projects">
+        <div class="sample-projects" id="work">
           <div>
             <p class="eyebrow">Featured Projects</p>
             <p class="section-title">Recent Work</p>
@@ -274,7 +291,7 @@
               <p class="cs-title">Email Management - Zero Inbox</p>
 
               <div class="tags">
-                <span class="project-label">Personal Project</span>
+                <span class="project-label">Gmail</span>
                 <span class="project-label">Email Management</span>
                 <span class="project-label">Organization</span>
               </div>
@@ -293,14 +310,6 @@
                   workflow for fast email retrieval.
                 </li>
               </ul>
-
-              <img
-                src="./assets/icons/gmail.svg"
-                alt=""
-                title="Gmail"
-                width="24"
-                height="24"
-              />
             </div>
 
             <!-- before and after diri -->
@@ -326,7 +335,7 @@
               <p class="cs-title">E-Commerce Sales Data Cleaning</p>
 
               <div class="tags">
-                <span class="project-label">Personal Project</span>
+                <span class="project-label">Google Sheets</span>
 
                 <span class="project-label">Data Entry</span>
                 <span class="project-label">Spreadsheet Support</span>
@@ -351,13 +360,6 @@
                   average order value, order quantities, and delivery statuses.
                 </li>
               </ul>
-              <img
-                src="./assets/icons/microsoft-excel.svg"
-                alt=""
-                title="Microsoft Excel"
-                width="24"
-                height="24"
-              />
             </div>
 
             <!-- before and after diri -->
@@ -429,7 +431,7 @@
       </div>
     </main>
 
-    <!-- <script src="assets/js/theme.js"></script> -->
+    <script src="assets/js/theme.js"></script>
     <script src="assets/js/project-data.js"></script>
     <script src="assets/js/project-render.js"></script>
     <script>
