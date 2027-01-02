@@ -928,6 +928,7 @@ table {
   gap: 0.5rem;
   padding: 10px 30px;
   border: none;
+  border-radius: 4px;
   font-size: var(--font-main);
   width: fit-content;
   white-space: nowrap;
